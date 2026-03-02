@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(which riscv64-unknown-elf-gcc:*)",
+      "WebFetch(domain:github.com)",
+      "Bash(chmod +x:*)",
+      "Bash(make clean:*)",
+      "Bash(make clean 2>&1 && make 2>&1)",
+      "Bash(true:*)",
+      "Bash(head:*)",
+      "Bash(tail:*)",
+      "Bash($CC:*)",
+      "Bash(bash:*)"
+    ]
+  }
+}
